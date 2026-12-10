@@ -1,0 +1,41 @@
+:root {
+  /* Core palette: warm cinema charcoal canvas, tonal surfaces, single vermilion accent */
+  --bg-canvas: #111113;
+  --bg-surface: #19191d;
+  --bg-elevated: #222228;
+  --bg-header: rgba(17, 17, 19, 0.9);
+
+  /* Text tokens (all WCAG AA verified >= 4.5:1) */
+  --text-primary: #f4f2ee;
+  --text-muted: #a8a5b0;
+  --text-on-accent: #ffffff;
+
+  /* Borders & dividers */
+  --border-subtle: #2a2a32;
+  --border-strong: #3e3e4a;
+
+  /* Single deliberate accent */
+  --accent-fill: #c62828;
+  --accent-fill-hover: #b71c1c;
+  --accent-text: #f0544f;
+  --accent-cue: #e53935;
+
+  /* Typography */
+  --font-display: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /* Deliberate radius hierarchy (never all-pill) */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  /* Layout & spacing */
+  --container-max: 1280px;
+  --gutter: clamp(1rem, 3vw, 2rem);
+  --header-height: 68px;
+
+  /* Motion (DIAL: MOTION 2) */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-mid: 280ms;
+}
